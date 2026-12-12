@@ -31,7 +31,7 @@ Software developer from Istanbul. I see code as transforming ideas into working 
 | Project | Description |
 |---|---|
 | [metaweave](https://github.com/nazimcanislam/metaweave) | Web site check CLI tool before ship it |
-| [shrinkify](https://github.com/nazimcanislam/shrinkify) | Video compression & media deduplication desktop tool |
+| [byte-diet](https://github.com/nazimcanislam/byte-diet) | Video compression desktop tool |
 | [gphotos-fixer](https://github.com/nazimcanislam/gphotos-fixer) | Google Photos Takeout metadata fixer |
 | [nazimcanislam.dev](https://github.com/nazimcanislam/nazimcanislam.dev) | Personal portfolio site |
 | [md-write](https://github.com/nazimcanislam/md-write) | Modern, minimal Markdown note-taking app |
